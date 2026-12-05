@@ -39,6 +39,17 @@ Short, scroll-stopping videos for brands on Instagram Reels, TikTok, YouTube Sho
 
 ---
 
+## 🎞️ AI Storytelling & Talking-Head Reels
+
+| | |
+|:---:|:---:|
+| [![Mera Zamana Aayega – AI short film](videos/mera-zamana-aayega-ai-short-film.jpg)](videos/mera-zamana-aayega-ai-short-film.mp4) | [![Success – AI motivational reel](videos/success-motivational-reel.jpg)](videos/success-motivational-reel.mp4) |
+| **Mera Zamana Aayega – AI Cinematic Short Film**<br>70 s · 16:9 · one woman's journey from village kitchen to classroom to laptop career, same character in every scene | **"Success" – AI Talking-Head Motivational Reel**<br>40 s · 9:16 · AI presenter, numbered tips, pop-up photo cards and animated captions |
+
+*Video files are in the [`videos`](videos/) folder of this repository.*
+
+---
+
 ## ✨ Motion Graphics Samples
 
 | | |
